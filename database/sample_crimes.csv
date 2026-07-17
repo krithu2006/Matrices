@@ -1,0 +1,13 @@
+crime_type,description,area,address,occurred_at,latitude,longitude,severity
+Burglary,Residential break-in reported downtown,Downtown,101 Market St,2026-01-12T21:15:00Z,40.7128,-74.0060,4
+Assault,Street assault near transit stop,Downtown,55 Broad St,2026-01-18T23:40:00Z,40.7069,-74.0113,5
+Theft,Phone theft in shopping district,Midtown,200 Center Ave,2026-02-02T17:20:00Z,40.7549,-73.9840,2
+Vehicle Theft,Car stolen from parking lot,Northside,88 North Rd,2026-02-11T03:10:00Z,40.7831,-73.9712,4
+Burglary,Commercial burglary at closed shop,Midtown,245 Center Ave,2026-03-05T02:35:00Z,40.7565,-73.9862,4
+Robbery,Armed robbery outside convenience store,East End,19 River Ln,2026-03-12T22:10:00Z,40.7306,-73.9352,5
+Theft,Bicycle theft from apartment rack,West Park,76 Elm St,2026-04-08T14:45:00Z,40.7295,-74.0170,2
+Vandalism,Vehicle windows broken overnight,Northside,92 North Rd,2026-04-19T05:25:00Z,40.7823,-73.9724,2
+Assault,Bar altercation requiring response,Downtown,18 Market St,2026-05-03T01:55:00Z,40.7139,-74.0049,4
+Fraud,Card skimming complaint,Midtown,311 Center Ave,2026-05-23T12:00:00Z,40.7552,-73.9819,3
+Burglary,Garage break-in reported,West Park,85 Elm St,2026-06-02T04:15:00Z,40.7289,-74.0181,3
+Theft,Shoplifting incident,East End,44 River Ln,2026-06-14T16:30:00Z,40.7317,-73.9346,2
